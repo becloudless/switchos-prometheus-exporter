@@ -1,5 +1,7 @@
 # switchos-prometheus-exporter
 
+> **Superseded.** Replaced by [switchkit](https://github.com/becloudless/switchkit) (board-independent API, drivers, Terraform provider and Prometheus exporter). No longer maintained.
+
 A Prometheus exporter for MikroTik SwOS switches (CSS106, CSS318, CSS328,
 CSS354, CSS610 families), backed by the unified
 [`github.com/becloudless/switchos-client`](../switchos-client) Go client.
